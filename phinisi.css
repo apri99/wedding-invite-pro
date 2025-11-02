@@ -1,0 +1,31 @@
+body {
+  font-family: 'Merriweather', serif;
+  background: linear-gradient(to bottom, #e0f7fa, #ffffff);
+  color: #3e2723;
+}
+
+.hero, .details, .actions {
+  border: 2px solid #795548;
+  background-color: #fff8e1;
+  padding: 1rem;
+  margin: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(121, 85, 72, 0.2);
+}
+
+input, textarea {
+  font-family: 'Merriweather', serif;
+  border: 1px solid #795548;
+  background-color: #fff;
+  padding: 0.5rem;
+  margin: 0.5rem 0;
+  width: 100%;
+}
+
+.dropzone {
+  border: 2px dashed #795548;
+  background-color: #fffde7;
+  text-align: center;
+  padding: 1rem;
+  cursor: pointer;
+}

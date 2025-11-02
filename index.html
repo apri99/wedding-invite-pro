@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles/minimalist.css" id="theme-link" />
+  <title>Undangan Pernikahan Digital</title>
+</head>
+<body>
+  <main id="invite">
+    <section class="theme-switcher">
+      <label for="themeSelect">🎨 Pilih Tema:</label>
+      <select id="themeSelect">
+        <option value="minimalist">Minimalist</option>
+        <option value="phinisi">Phinisi</option>
+        <option value="javanese">Javanese</option>
+      </select>
+    </section>
+
+    <section class="hero">
+      <input type="text" id="brideName" placeholder="Nama Mempelai Wanita" />
+      <input type="text" id="groomName" placeholder="Nama Mempelai Pria" />
+      <div id="photoDrop" class="dropzone">🖼️ Tarik & Lepas Foto Mempelai</div>
+    </section>
+
+    <section class="details">
+      <input type="date" id="weddingDate" />
+      <input type="text" id="location" placeholder="Lokasi Acara" />
+      <textarea id="message" placeholder="Pesan untuk tamu..."></textarea>
+    </section>
+
+    <section class="actions">
+      <button onclick="exportToPDF()">📄 Simpan PDF</button>
+      <button onclick="exportToWord()">📝 Simpan Word</button>
+    </section>
+  </main>
+
+  <script src="scripts/dragdrop.js"></script>
+  <script src="scripts/editable.js"></script>
+  <script src="scripts/export-pdf.js"></script>
+  <script src="scripts/export-docx.js"></script>
+  <script src="scripts/theme-switcher.js"></script>
+</body>
+</html>
